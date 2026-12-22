@@ -1,6 +1,6 @@
-# Ansible In One Shot — TrainWithShubham
+# Ansible 
 
-Learn Ansible hands-on with real AWS infrastructure provisioned by Terraform.
+Ansible hands-on with real AWS infrastructure provisioned by Terraform.
 Scratch → pro in a single ~4-hour live session.
 
 **The setup mirrors the real world:** one **control node** runs Ansible and manages
@@ -30,7 +30,7 @@ your laptop ──(one-time bootstrap)──▶ control-node-ubuntu ──(priva
 
 ```bash
 # 1. Clone and enter the repo
-git clone https://github.com/TrainWithShubham/ansible-in-one-shot.git
+git clone https://github.com/jaideep-mahala/ansible.git
 cd ansible-in-one-shot
 
 # 2. Generate an SSH key pair (no .pem extension — matches the Terraform default)
@@ -209,6 +209,3 @@ cd terraform && terraform destroy -auto-approve
 
 ---
 
-## Maintainer
-
-**Shubham Londhe** — [TrainWithShubham](https://github.com/LondheShubham153)
